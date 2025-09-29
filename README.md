@@ -52,7 +52,8 @@ Expected: `Logged out`
 git init
 git add .
 git commit -m "Local passport auth lab"
-git remote add origin https://github.com/ngoc-gif/local_passport_auth_service
+git remote add origin https://github.com/ThanhThao20041310/local_passport_auth_service.git
+git branch -M main
 git branch -M main
 git push -u origin main
 ```
