@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "local_passport_auth_service",
+=======
+  "name": "myservices",
+>>>>>>> 6c740642b175483278455914afde12aff0f37048
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -8,6 +12,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+<<<<<<< HEAD
   "dependencies": {
     "bcryptjs": "^3.0.2",
     "ejs": "^3.1.10",
@@ -18,4 +23,13 @@
     "passport-local": "^1.0.0"
   },
   "description": ""
+=======
+  "description": "",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.2",
+    "uuid": "^13.0.0"
+  }
+>>>>>>> 6c740642b175483278455914afde12aff0f37048
 }
